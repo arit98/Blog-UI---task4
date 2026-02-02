@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans:
+    "Inter", ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji",
+    "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+/* Enable class-based dark mode for Tailwind v4 */
+@variant dark (&:where(.dark, .dark *));
+
+html,
+body {
+  @apply transition-colors duration-300;
+}
+
+/* Explicitly handle dark mode for root elements */
+html.dark,
+body.dark {
+  background-color: #121212;
+  color: white;
+}
+
+html {
+  background-color: #ECECEC;
+  color: #362F4F; /* zinc-900 */
+}
